@@ -12,6 +12,7 @@
 | [Memoria](memoria.md) | Explicación y discusión de las mejoras, la heurística y los resultados. |
 | [Evidencias iniciales](evidencias/estado-inicial.md) | Comprobaciones realizadas antes de desarrollar la búsqueda. |
 | [Revisión documental](evidencias/revision-documental.json) | Integridad de fuentes, enlaces, páginas y alcance de los cambios. |
+| [Auditoría de I00 a I02](evidencias/auditoria-i00-i02.md) | Requisitos comprobados, resultados de las pruebas, versiones y pendientes de cierre. |
 
 El material de consulta convertido a Markdown está en
 [`docs/asignatura/`](../../docs/asignatura/README.md), fuera del módulo de

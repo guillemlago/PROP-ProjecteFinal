@@ -3,6 +3,8 @@
 Conversión de los nueve PDF de `DOCUMENTACION`: **201 páginas**, con texto
 extraíble y una vista de cada página. Se conserva el idioma y la autoría
 presentes en los documentos. Los originales permanecen en su ubicación.
+El PDF específico de Bombardment se consulta en su
+[equivalente original en Markdown](../referencia/README-inicial.md).
 
 | Documento | Páginas | Uso en el proyecto |
 | --- | --- | --- |

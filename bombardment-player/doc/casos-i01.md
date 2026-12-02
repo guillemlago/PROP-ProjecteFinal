@@ -20,7 +20,8 @@
 El [CSV de casos](../src/test/resources/casos-i01.csv) contiene el estado de
 partida, la lista completa de jugadas legales, la jugada que se aplica y
 el FEN y resultado esperados. Cada expectativa se deriva de las reglas.
-`ModelReferenceTest` comprueba también que el estado padre permanece intacto.
+`ModelReferenceTest` comprueba también los recuentos de piedras del padre
+y del hijo a partir de los FEN esperados. La copia preserva el estado padre.
 
 | Casos | Resultado esperado y motivo |
 | --- | --- |
@@ -64,3 +65,5 @@ Convención para I02 y las comparaciones posteriores:
 La [verificación de I01](evidencias/i01-verificacion.md) recoge los comandos
 ejecutados y los resultados. Estas pruebas establecen el comportamiento del
 modelo para reutilizarlo cuando se implemente minimax.
+La [revisión posterior](evidencias/auditoria-i00-i02.md) repite la compilación
+independiente con las pruebas acumuladas hasta I02.

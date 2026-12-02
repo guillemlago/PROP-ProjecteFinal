@@ -153,8 +153,8 @@ El manifiesto del JAR conserva el punto de entrada del jugador.
 [Verificación e informes](evidencias/i01-verificacion.md).
 
 **Versión de I01:** `v0.1-casos`. El cierre técnico se comprobó en local.
-La publicación del commit y del tag queda pendiente del cambio de visibilidad
-del repositorio a privado. Siguiente etapa técnica: I02, minimax de referencia.
+El estado actualizado del commit y el tag figura en la revisión de I00 a I02.
+Siguiente etapa técnica: I02, minimax de referencia.
 
 ## 2026-12-02 · Sesión 04 · Preparación de minimax de referencia
 
@@ -176,6 +176,22 @@ de IA en la memoria. [Informe de las pruebas nuevas](evidencias/i02-pruebas-refe
 **Estado:** I02 en curso. Queda implementar el recorrido de minimax
 a profundidad fija y comparar las jugadas, valores y nodos con el CSV.
 La etiqueta de cierre de I02 queda pendiente de esa verificación.
+
+## 2026-12-02 · Sesión 05 · Revisión de I00 a I02
+
+Se contrastaron el enunciado en PDF, el README archivado, el plan, la normativa
+y las evidencias del repositorio. La referencia de I00 es el commit
+`f326d8a`, identificado ahora por la etiqueta local `v0.0-documentacion`.
+`v0.1-casos` apunta al commit `1bd2e9c`. Ambos commits están en GitHub.
+En esta comprobación las etiquetas seguían en local y el repositorio era
+público. La inscripción y el acceso de revisión siguen por confirmar.
+
+En I01 se reforzó el control de recuentos del tablero padre y del hijo.
+En I02 se anotaron y verificaron todas las ramas de los nueve árboles,
+incluidas la primera jugada óptima, el valor de raíz y el total de nodos.
+Pasaron 56 pruebas en el proyecto completo y 43 en el módulo independiente.
+La implementación y la comprobación de decisiones de minimax quedan
+pendientes para el equipo. [Auditoría y resultados](evidencias/auditoria-i00-i02.md).
 
 ## Plantilla para una nueva sesión
 

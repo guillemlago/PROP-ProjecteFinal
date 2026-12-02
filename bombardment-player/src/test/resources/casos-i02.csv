@@ -1,10 +1,10 @@
-id,fenInicial,profundidad,primeraJugadaOptima,valor,nodos
-meta-blancas, ..../W.../...B/.... w, 1, a3-a4, 1000, 4
-meta-negras, ..../...W/B.../.... b, 1, a2-a1, 1000, 4
-explosion-decisiva, ..../..../BB../WW.W w, 1, a1*, 1000, 7
-tablas-obligadas, ..../..../BB../W... w, 1, a1*, 0, 2
-defensa-blancas-horizonte-uno, ..../..../BW../.... w, 1, b2-a3, 0, 5
-defensa-blancas, ..../..../BW../.... w, 2, b2*, 0, 14
-defensa-negras-horizonte-uno, ..../WB../..../.... b, 1, b3-a2, 0, 5
-defensa-negras, ..../WB../..../.... b, 2, b3*, 0, 14
-derrota-inevitable, ..../..../...B/W... w, 2, a1-a2, -1000, 10
+id,fenInicial,profundidad,primeraJugadaOptima,valor,nodos,ramas
+meta-blancas, ..../W.../...B/.... w, 1, a3-a4, 1000, 4, a3-a4:1000 a3-b4:1000 a3*:-1000
+meta-negras, ..../...W/B.../.... b, 1, a2-a1, 1000, 4, a2-a1:1000 a2-b1:1000 a2*:-1000
+explosion-decisiva, ..../..../BB../WW.W w, 1, a1*, 1000, 7, b1-c2:1 d1-c2:1 d1-d2:1 a1*:1000 b1*:1000 d1*:0
+tablas-obligadas, ..../..../BB../W... w, 1, a1*, 0, 2, a1*:0
+defensa-blancas-horizonte-uno, ..../..../BW../.... w, 1, b2-a3, 0, 5, b2-a3:0 b2-b3:0 b2-c3:0 b2*:0
+defensa-blancas, ..../..../BW../.... w, 2, b2*, 0, 14, b2-a3/a2-a1:-1000 b2-b3/a2-a1:-1000 b2-c3/a2-a1:-1000 b2*:0
+defensa-negras-horizonte-uno, ..../WB../..../.... b, 1, b3-a2, 0, 5, b3-a2:0 b3-b2:0 b3-c2:0 b3*:0
+defensa-negras, ..../WB../..../.... b, 2, b3*, 0, 14, b3-a2/a3-a4:-1000 b3-b2/a3-a4:-1000 b3-c2/a3-a4:-1000 b3*:0
+derrota-inevitable, ..../..../...B/W... w, 2, a1-a2, -1000, 10, a1-a2/d2-c1:-1000 a1-b2/d2-c1:-1000 a1*:-1000

@@ -4,7 +4,9 @@ Las decisiones esperadas corresponden a minimax sin poda y a profundidad
 fija. Se reutilizan las reglas y métricas de los [casos de I01](casos-i01.md).
 El [CSV de I02](../src/test/resources/casos-i02.csv) contiene los FEN, la
 profundidad, la primera jugada óptima, el valor de la raíz y el número de
-nodos esperado.
+nodos esperado. La columna `ramas` documenta cada jugada de la raíz y su
+puntuación. Cuando hay una respuesta rival de victoria, se escribe como
+`jugada/respuesta:valor`.
 
 ## Valoración y desempate
 
@@ -51,9 +53,12 @@ la primera jugada legal sirve como elección inicial.
 
 ## Comprobación al conectar la búsqueda
 
-`ReferenceEvaluationTest` comprueba la puntuación de hojas concretas,
-el cambio de signo entre perspectivas y la estructura de los nueve árboles.
-El equipo puede usar el CSV para probar su búsqueda a ambas profundidades.
-Cada fila exige la jugada, el valor y los nodos indicados, con el FEN de
-entrada intacto después de la llamada. Esa comparación sigue pendiente
-hasta conectar el recorrido de minimax.
+`ReferenceEvaluationTest` comprueba todas las jugadas de la raíz en orden,
+reproduce cada línea anotada y verifica el valor, la primera jugada óptima
+y el número de nodos. A profundidad 2, cada rama con una respuesta rival
+ganadora queda acotada exactamente por `-1000`. La prueba también comprueba
+el cambio de signo entre perspectivas en hojas concretas.
+
+Estas pruebas validan el CSV. Para cerrar la iteración, el equipo ejecutará
+su minimax a ambas profundidades y comparará su jugada, valor y nodos con
+cada fila, comprobando que el FEN de entrada se mantiene intacto.

@@ -1,0 +1,81 @@
+{
+  "checked_on": "2026-12-02",
+  "readme_original_commit": "7bb12c2",
+  "readme_original_sha256": "785981db31bbfcabd97e08ab19d751e967ad8d97c561d59150964d37ae6c57b4",
+  "readme_preserved": true,
+  "bombardment_pdf": {
+    "name": "PROP_Bombardment_README.pdf",
+    "pages_reviewed": 15,
+    "sha256": "ce7d6d59f1c3c4d5bbab42d411836693a1df0f55700379c380673c253ba2798b"
+  },
+  "other_pdf_hashes_checked": 9,
+  "document_page_images_checked": 201,
+  "opening_sets_checked": 5,
+  "local_links_checked": 355,
+  "anchors_checked": 23,
+  "local_tags": {
+    "v0.0-documentacion": "f326d8ac35ac2d2ba3e53d55d39b4a0d716225ca",
+    "v0.1-casos": "1bd2e9c71b44eb08ddcb4eed99046256681bcf63"
+  },
+  "remote_refs": {
+    "refs/heads/main": "07d0a01b84aeacc5af13268984b1ccb2ad7abcfc"
+  },
+  "github_visibility": "public",
+  "production_changes": [],
+  "reactor": {
+    "build_success": true,
+    "tests": 56,
+    "suites": [
+      {
+        "suite": "edu.upc.epsevg.prop.bombardment.engine.IsolationTest",
+        "tests": 6,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "suite": "edu.upc.epsevg.prop.bombardment.GameStatusTest",
+        "tests": 7,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "suite": "edu.upc.epsevg.prop.bombardment.player.ModelReferenceTest",
+        "tests": 15,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "suite": "edu.upc.epsevg.prop.bombardment.player.ReferenceEvaluationTest",
+        "tests": 28,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    ]
+  },
+  "standalone": {
+    "build_success": true,
+    "tests": 43,
+    "suites": [
+      {
+        "suite": "edu.upc.epsevg.prop.bombardment.player.ModelReferenceTest",
+        "tests": 15,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "suite": "edu.upc.epsevg.prop.bombardment.player.ReferenceEvaluationTest",
+        "tests": 28,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    ]
+  },
+  "csv_negative_control_detected_both_changes": true,
+  "errors": []
+}

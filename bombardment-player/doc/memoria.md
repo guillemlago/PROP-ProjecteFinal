@@ -90,6 +90,7 @@ el desarrollo y se revisará antes de la entrega.
 | OpenAI Codex | Auditoría documental de cobertura: comparación con el enunciado completo, aclaración de comandos y configuración, y matriz de requisitos e iteraciones. | «Revisa que las iteraciones y la normativa cubran todo el enunciado y que el README conserve todos los comandos y la información importante, sin tocar el código.» |
 | OpenAI Codex | Preparación de posiciones FEN, pruebas JUnit del modelo y compilación independiente en I01. | «empieza a hacer la it1 y subelo al github» |
 | OpenAI Codex | Fragmento de valoración de hojas en `MyPlayer.evaluate`, casos tácticos y pruebas de puntuación y tamaño de árbol para I02. | «vale ya lo he subido, haz la it2» |
+| OpenAI Codex | Revisión del PDF y de las etapas I00 a I02. Refuerzo de las pruebas de recuento en I01 y contraste de valores, desempates y nodos de las ramas anotadas en I02. | «revisa todas las it de la 0 a la 2 para que queden lo mas correctas y completas possible» |
 
 La discusión y el análisis experimental quedan pendientes de los integrantes.
 La conversión documental se hizo con una herramienta temporal fuera del repositorio.

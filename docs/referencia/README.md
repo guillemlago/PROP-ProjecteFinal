@@ -14,3 +14,8 @@ presentación actual del proyecto está en el [README principal](../../README.md
 fuente y de la copia, y verificación de igualdad al normalizar esas rutas.
 [Mapa de cobertura](cobertura.md): dónde se conserva cada apartado en la
 documentación actual.
+
+La copia local `PROP_Bombardment_README.pdf` usa otra maquetación del mismo
+contenido. La referencia en Markdown conserva los comandos y apartados
+para consultarlos desde GitHub.
+[Contraste del PDF y la referencia](../../bombardment-player/doc/evidencias/auditoria-i00-i02.md).

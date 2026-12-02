@@ -48,6 +48,7 @@ class ModelReferenceTest {
         child.movePiece(move);
 
         assertEquals(finalFen, child.toFen());
+        assertStoneCounts(finalFen, child);
         assertEquals(result.winner, child.getWinner());
         assertEquals(result != Result.EN_CURSO, child.isGameOver());
         assertEquals(result == Result.TABLAS, child.isDraw());
@@ -60,9 +61,17 @@ class ModelReferenceTest {
         }
 
         assertEquals(initialFen, parent.toFen());
+        assertStoneCounts(initialFen, parent);
         assertFalse(parent.isGameOver());
         assertNull(parent.getLastMove());
         assertEquals(0, parent.getPlies());
+    }
+
+    private static void assertStoneCounts(String fen, GameStatus status) {
+        assertEquals(fen.chars().filter(cell -> cell == 'W').count(),
+                status.getStoneCount(PlayerType.PLAYER1));
+        assertEquals(fen.chars().filter(cell -> cell == 'B').count(),
+                status.getStoneCount(PlayerType.PLAYER2));
     }
 
     @ParameterizedTest

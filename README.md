@@ -16,7 +16,8 @@ una heurística específica del juego y experimentos reproducibles para medir
 el efecto de cada mejora.
 
 **Estado actual:** I01 verificada e I02 en curso. Ya están preparados los
-casos de búsqueda a profundidad fija y la valoración de hojas.
+casos de búsqueda a profundidad fija y la valoración de hojas. Las pruebas
+comprueban los resultados esperados de los nueve árboles de referencia.
 `MyPlayer` escoge una jugada aleatoria hasta que se conecte la búsqueda.
 
 ## Documentación
@@ -31,6 +32,7 @@ casos de búsqueda a profundidad fija y la valoración de hojas.
 - [Material de la asignatura en Markdown](docs/asignatura/README.md): nueve documentos con sus páginas visuales.
 - [Referencia inicial íntegra](docs/referencia/README-inicial.md): comandos, ejemplos y requisitos conservados para consulta.
 - [Cobertura del enunciado](bombardment-player/doc/cobertura-enunciado.md): relación de requisitos, iteraciones y comprobaciones.
+- [Revisión de I00 a I02](bombardment-player/doc/evidencias/auditoria-i00-i02.md): pruebas, commits, etiquetas y pendientes de cierre.
 
 ## El juego
 

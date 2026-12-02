@@ -9,10 +9,10 @@ las iteraciones y las evidencias que permitirán verificarlo.
 
 ## Punto de partida
 
-La infraestructura compila y sus 13 pruebas existentes pasan. `MyPlayer`
-selecciona movimientos aleatorios, devuelve cero nodos y profundidad cero,
-y todavía no tiene búsqueda ni pruebas propias. La valoración de material
-presente en la clase no interviene en la selección del movimiento.
+El estado inicial se documentó en I00. I01 añadió pruebas de reglas y API.
+I02 tiene una valoración de hojas y pruebas de los árboles de referencia.
+`MyPlayer.move()` sigue eligiendo al azar y comunicando cero nodos y
+profundidad. [Revisión y evidencias de I00 a I02](evidencias/auditoria-i00-i02.md).
 
 La base conceptual es el trabajo de Connecta-4: copias del tablero,
 terminales antes del corte de profundidad, evaluación desde un punto de
@@ -25,9 +25,9 @@ heurística de ventanas de cuatro fichas no representa su objetivo.
 
 | Iteración | Resultado esperado | Dependencia | Estado |
 | --- | --- | --- | --- |
-| I00 | Documentación organizada y diario iniciado | Ninguna | Preparada; etapa del diario abierta |
-| I01 | Modelo comprendido y casos de referencia | I00 | Verificada en local |
-| I02 | Minimax de referencia a profundidad fija | I01 | En curso. Valoración de hojas y casos preparados. |
+| I00 | Documentación organizada y diario iniciado | Ninguna | Documentación verificada. Pendientes los trámites del equipo y el tag en GitHub. |
+| I01 | Modelo comprendido y casos de referencia | I00 | Validación técnica completa. Commit en GitHub y tag en local. |
+| I02 | Minimax de referencia a profundidad fija | I01 | En curso. Valoración y casos verificados. Falta conectar minimax. |
 | I03 | Alfa-beta equivalente y medible | I02 | Pendiente |
 | I04 | Profundización iterativa que respeta `timeout()` | I03 | Pendiente |
 | I05 | Heurística propia explicada y contrastada | I04 | Pendiente |
@@ -38,9 +38,8 @@ heurística de ventanas de cuatro fichas no representa su objetivo.
 | I10 | Memoria completa y preparación de la defensa | I09 | Pendiente; redacción progresiva desde I01 |
 | I11 | ZIP reproducido y lista de entrega cerrada | I10 | Pendiente |
 
-Los identificadores de versión de este plan son propuestas. No representan
-tags creados ni experimentos realizados. Un tag solo se anotará como
-existente cuando apunte al commit que contiene la versión y sus evidencias.
+Las propuestas de versión se distinguen de los tags existentes. El diario
+indica el commit probado y si su tag está en local o publicado en GitHub.
 
 La ordenación avanzada, las tablas de transposiciones, Zobrist y las variantes
 de búsqueda se estudian en I06–I08 como mejoras candidatas. Su adopción no es
@@ -74,9 +73,11 @@ inventar partidas, porcentajes, ficheros ni tags.
 - [x] Preparar la memoria, el índice de evidencias y el diario real.
 - [x] Comprobar la compilación inicial y registrar su alcance.
 - [ ] Confirmar integrantes, nombre e identificador del equipo del proyecto final.
-- [ ] Verificar inscripción y los NIF requeridos en el registro, además del acceso de revisión al GitHub privado.
+- [ ] Verificar la inscripción y los NIF requeridos en el registro.
+- [ ] Cambiar el repositorio a privado y comprobar el acceso de la cuenta de revisión.
 - [x] Guardar los documentos en un commit y registrar su identificador real: `f326d8a`.
-- [ ] Crear y publicar el tag de la etapa documental, anotando el commit que contiene sus evidencias.
+- [x] Crear el tag local `v0.0-documentacion` sobre `f326d8a`.
+- [ ] Publicar el tag cuando el repositorio sea privado.
 
 **Cierre:** documentos enlazados y revisados, datos de equipo confirmados y
 primera etapa del diario cerrada con su versión. La organización local no
@@ -100,8 +101,10 @@ terminales y simetrías equivalentes. Conservar los estados de referencia para
 las iteraciones siguientes.
 
 **Cierre técnico:** [casos de referencia](casos-i01.md) y
-[resultados de la verificación](evidencias/i01-verificacion.md). El
-[diario](registre.md) recoge el estado de la publicación de `v0.1-casos`.
+[resultados de la verificación](evidencias/i01-verificacion.md). El commit
+`1bd2e9c` está en GitHub y `v0.1-casos` está en local. Queda publicar el tag
+en el repositorio privado. La revisión de I00–I02 también comprueba los
+recuentos de piedras a partir de los FEN.
 
 ## I02 · Minimax de referencia
 
@@ -112,19 +115,21 @@ las iteraciones siguientes.
 - [ ] Resolver terminales antes de evaluar el límite de profundidad.
 - [x] Usar inicialmente una evaluación sencilla, como diferencia de piedras.
 - [ ] Inicializar la elección con una jugada legal, incluso si todas pierden.
-- [ ] Establecer desempate determinista y convención de nodos.
+- [x] Documentar el desempate por primera jugada óptima y la convención de nodos.
+- [ ] Aplicar el desempate y el conteo en la búsqueda.
 - [x] Separar terminales y heurística: ninguna valoración no terminal supera una victoria.
 - [ ] Conservar una forma de ejecutar la referencia a profundidad fija para las pruebas.
+- [ ] Ejecutar el minimax del equipo sobre el CSV y comprobar jugada, valor, nodos y estado de entrada para cada caso.
 
 **Validación:** victoria inmediata, defensa obligada, explosión decisiva,
 tablas, derrota inevitable y equivalencia para ambos colores. Comparar el
 valor obtenido con una enumeración manual en árboles pequeños.
-Los [casos de I02](casos-i02.md) fijan las jugadas, valores y nodos
-esperados. Queda conectar la búsqueda y contrastar sus resultados con el CSV.
+Los [casos de I02](casos-i02.md) fijan las jugadas, valores y nodos esperados.
+Las pruebas reconstruyen las líneas anotadas para comprobar esas expectativas.
 
-**Cierre:** decisiones y valores correctos. Esta variante sirve de referencia
-de corrección; no se considera todavía un jugador válido bajo tiempo.
-Versión propuesta: `v0.2-minimax`.
+**Cierre:** implementar y verificar el recorrido escrito por el equipo.
+Esta variante sirve de referencia de corrección a profundidad fija. El
+contrato de tiempo se valida en I04. Versión propuesta: `v0.2-minimax`.
 
 ## I03 · Poda alfa-beta
 

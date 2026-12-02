@@ -17,6 +17,8 @@ Las condiciones de otras actividades no cambian las de Bombardment.
 
 Las referencias externas al módulo se consultan desde el repositorio completo.
 Las condiciones necesarias para preparar la entrega se reproducen aquí.
+El PDF de Bombardment se contrastó con la referencia archivada en la
+[revisión de I00 a I02](evidencias/auditoria-i00-i02.md).
 La [matriz de cobertura](cobertura-enunciado.md) asigna cada apartado del
 enunciado a las iteraciones y a sus comprobaciones.
 
@@ -196,9 +198,10 @@ No contar las mismas aperturas como observaciones independientes nuevas.
 | Fuera del alcance permitido | Encargar el jugador completo, toda la búsqueda o toda la heurística; encargar el análisis y las conclusiones de la memoria. |
 
 El equipo escribe su código y su análisis. La declaración final identifica
-herramientas, usos y ejemplos de peticiones; el uso que requiere declaración
-sin declararlo constituye una falta. El trabajo actual se limita a preparar
-documentación y planificación. La memoria ya registra ese uso de apoyo.
+herramientas, usos y ejemplos de peticiones. Omitir un uso que exige
+declaración constituye una falta. La memoria registra los usos de apoyo
+reales, incluidos el fragmento de evaluación de I02 y las comprobaciones
+que lo acompañan.
 
 ## Formato y comprobación de la entrega
 
