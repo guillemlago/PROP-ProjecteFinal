@@ -1,0 +1,10 @@
+id,fenInicial,jugada,fenFinal,resultado,jugadasLegales
+meta-blancas, ..../W.../...B/.... w, a3-b4, .W../..../...B/.... b, BLANCAS, a3-a4 a3-b4 a3*
+meta-negras, ..../...W/B.../.... b, a2-b1, ..../...W/..../.B.. w, NEGRAS, a2-a1 a2-b1 a2*
+eliminacion-blancas, ..../..../BB../WW.W w, a1*, ..../..../..../...W b, BLANCAS, b1-c2 d1-c2 d1-d2 a1* b1* d1*
+eliminacion-negras, BB.B/WW../..../.... b, a4*, ...B/..../..../.... w, NEGRAS, b4-c3 d4-c3 d4-d3 a4* b4* d4*
+tablas-blancas, ..../..../BB../W... w, a1*, ..../..../..../.... b, TABLAS, a1*
+tablas-negras, B.../WW../..../.... b, a4*, ..../..../..../.... w, TABLAS, a4*
+diagonal-blancas, ..../B..B/W.../.... w, a2-b3, ..../BW.B/..../.... b, EN_CURSO, a2-b3 a2*
+diagonal-negras, ..../B.../W..W/.... b, a3-b2, ..../..../WB.W/.... w, EN_CURSO, a3-b2 a3*
+sacrificio-blancas, ...B/..../..../W... w, a1*, ...B/..../..../.... b, NEGRAS, a1-a2 a1-b2 a1*

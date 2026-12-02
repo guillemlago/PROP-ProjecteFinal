@@ -138,6 +138,24 @@ modelo y motor pertenecen a la sesión inicial; no se presentan como pruebas
 nuevas. La cobertura verificada es documental: implementación, experimentos,
 inscripción, acceso remoto y tags siguen pendientes según el plan.
 
+## 2026-12-02 · Sesión 03 · I01, reglas y posiciones de referencia
+
+La preparación se retomó sobre el commit `f326d8a`, ya publicado en GitHub.
+En I01 se definieron las convenciones de coordenadas, turno, terminales y
+métricas. Se añadieron nueve posiciones FEN con resultados esperados
+calculados a partir de las reglas y pruebas JUnit para reutilizarlas.
+Los casos incluyen ambos colores, victoria por meta y eliminación, tablas,
+jugada única y conservación del estado padre. [Casos de referencia](casos-i01.md).
+
+Pasaron 28 pruebas con JDK 21 y compilación para Java 17. El módulo
+`bombardment-player` también compiló por separado y sus 15 pruebas pasaron.
+El manifiesto del JAR conserva el punto de entrada del jugador.
+[Verificación e informes](evidencias/i01-verificacion.md).
+
+**Versión de I01:** `v0.1-casos`. El cierre técnico se comprobó en local.
+La publicación del commit y del tag queda pendiente del cambio de visibilidad
+del repositorio a privado. Siguiente etapa técnica: I02, minimax de referencia.
+
 ## Plantilla para una nueva sesión
 
 Copiar este apartado al añadir actividad real; no rellenar resultados por adelantado.

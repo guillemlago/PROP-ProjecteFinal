@@ -26,7 +26,7 @@ heurística de ventanas de cuatro fichas no representa su objetivo.
 | Iteración | Resultado esperado | Dependencia | Estado |
 | --- | --- | --- | --- |
 | I00 | Documentación organizada y diario iniciado | Ninguna | Preparada; etapa del diario abierta |
-| I01 | Modelo comprendido y casos de referencia | I00 | Pendiente; compilación inicial comprobada |
+| I01 | Modelo comprendido y casos de referencia | I00 | Verificada en local |
 | I02 | Minimax de referencia a profundidad fija | I01 | Pendiente |
 | I03 | Alfa-beta equivalente y medible | I02 | Pendiente |
 | I04 | Profundización iterativa que respeta `timeout()` | I03 | Pendiente |
@@ -75,7 +75,7 @@ inventar partidas, porcentajes, ficheros ni tags.
 - [x] Comprobar la compilación inicial y registrar su alcance.
 - [ ] Confirmar integrantes, nombre e identificador del equipo del proyecto final.
 - [ ] Verificar inscripción y los NIF requeridos en el registro, además del acceso de revisión al GitHub privado.
-- [ ] Guardar los documentos en un commit y registrar su identificador real.
+- [x] Guardar los documentos en un commit y registrar su identificador real: `f326d8a`.
 - [ ] Crear y publicar el tag de la etapa documental, anotando el commit que contiene sus evidencias.
 
 **Cierre:** documentos enlazados y revisados, datos de equipo confirmados y
@@ -86,21 +86,22 @@ confirma la configuración del repositorio remoto ni la inscripción.
 
 **Resultado:** comprender qué posiciones y movimientos debe manejar el jugador.
 
-- [ ] Comprobar JDK 17 o posterior, Maven y compilación independiente del jugador con la API instalada.
-- [ ] Repasar avances, diagonales vacías, explosiones y finales con ambos colores.
-- [ ] Fijar las convenciones: `board[y][x]`, fila cero abajo y turno en cada estado.
-- [ ] Preparar posiciones pequeñas y FEN con soluciones calculables a mano.
-- [ ] Cubrir victoria por meta, eliminación, explosión que deja tablas y bordes.
-- [ ] Comprobar que generar hijos mediante copia no modifica el estado recibido.
-- [ ] Definir qué cuenta como nodo y como profundidad en todas las variantes.
-- [ ] Documentar el tratamiento de estados terminales según el contrato del motor.
+- [x] Comprobar JDK 17 o posterior, Maven y compilación independiente del jugador con la API instalada.
+- [x] Repasar avances, diagonales vacías, explosiones y finales con ambos colores.
+- [x] Fijar las convenciones: `board[y][x]`, fila cero abajo y turno en cada estado.
+- [x] Preparar posiciones pequeñas y FEN con soluciones calculables a mano.
+- [x] Cubrir victoria por meta, eliminación, explosión que deja tablas y bordes.
+- [x] Comprobar que generar hijos mediante copia no modifica el estado recibido.
+- [x] Definir qué cuenta como nodo y como profundidad en todas las variantes.
+- [x] Documentar el tratamiento de estados terminales según el contrato del motor.
 
 **Validación:** casos con los dos colores, una única jugada legal, posiciones
 terminales y simetrías equivalentes. Conservar los estados de referencia para
 las iteraciones siguientes.
 
-**Cierre:** resultados esperados razonados y comprobables. Versión propuesta:
-`v0.1-casos`. Documentar modelo y métricas en la memoria.
+**Cierre técnico:** [casos de referencia](casos-i01.md) y
+[resultados de la verificación](evidencias/i01-verificacion.md). El
+[diario](registre.md) recoge el estado de la publicación de `v0.1-casos`.
 
 ## I02 · Minimax de referencia
 
