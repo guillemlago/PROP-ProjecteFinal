@@ -23,6 +23,7 @@ import java.util.List;
 public class MyPlayer implements IPlayer, IAuto {
 
     private static final java.util.Random RANDOM = new java.util.Random();
+    private static final int WIN_SCORE = 1000;
     private final String name;
     /** Es posa a cert des d'un altre fil quan s'acaba el temps: per això és volatile. */
     private volatile boolean timeoutReached;
@@ -56,9 +57,15 @@ public class MyPlayer implements IPlayer, IAuto {
         return name;
     }
 
-    /** Heurística des del punt de vista de {@code p}. */
-    private double evaluate(GameStatus s, PlayerType p) {
-        // TODO: la vostra heurística. Exemple trivial: diferència de pedres.
-        return s.getStoneCount(p) - s.getStoneCount(p.opposite());
+    /** Valor de fulla des del punt de vista del jugador a l'arrel. */
+    static int evaluate(GameStatus s, PlayerType rootPlayer) {
+        if (s.isGameOver()) {
+            PlayerType winner = s.getWinner();
+            if (winner == null) {
+                return 0;
+            }
+            return winner == rootPlayer ? WIN_SCORE : -WIN_SCORE;
+        }
+        return s.getStoneCount(rootPlayer) - s.getStoneCount(rootPlayer.opposite());
     }
 }

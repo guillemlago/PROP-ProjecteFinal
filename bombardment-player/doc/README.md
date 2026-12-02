@@ -8,6 +8,7 @@
 | [Cobertura del enunciado](cobertura-enunciado.md) | Cada requisito relacionado con su fuente, iteración y comprobación. |
 | [Guía técnica](guia-tecnica.md) | Modelo del juego, API, comandos y protocolo de comparación. |
 | [Casos de referencia de I01](casos-i01.md) | Reglas comprobadas, posiciones FEN, terminales y métricas para la búsqueda. |
+| [Casos de referencia de I02](casos-i02.md) | Valoración de hojas, jugadas esperadas y árboles a profundidad fija. |
 | [Memoria](memoria.md) | Explicación y discusión de las mejoras, la heurística y los resultados. |
 | [Evidencias iniciales](evidencias/estado-inicial.md) | Comprobaciones realizadas antes de desarrollar la búsqueda. |
 | [Revisión documental](evidencias/revision-documental.json) | Integridad de fuentes, enlaces, páginas y alcance de los cambios. |

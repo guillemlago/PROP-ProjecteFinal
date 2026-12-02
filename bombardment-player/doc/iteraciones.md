@@ -27,7 +27,7 @@ heurística de ventanas de cuatro fichas no representa su objetivo.
 | --- | --- | --- | --- |
 | I00 | Documentación organizada y diario iniciado | Ninguna | Preparada; etapa del diario abierta |
 | I01 | Modelo comprendido y casos de referencia | I00 | Verificada en local |
-| I02 | Minimax de referencia a profundidad fija | I01 | Pendiente |
+| I02 | Minimax de referencia a profundidad fija | I01 | En curso. Valoración de hojas y casos preparados. |
 | I03 | Alfa-beta equivalente y medible | I02 | Pendiente |
 | I04 | Profundización iterativa que respeta `timeout()` | I03 | Pendiente |
 | I05 | Heurística propia explicada y contrastada | I04 | Pendiente |
@@ -110,15 +110,17 @@ las iteraciones siguientes.
 - [ ] Adaptar el esquema MAX/MIN trabajado en Connecta-4 a `Move` y `GameStatus`.
 - [ ] Mantener el punto de vista del jugador raíz durante toda la búsqueda.
 - [ ] Resolver terminales antes de evaluar el límite de profundidad.
-- [ ] Usar inicialmente una evaluación sencilla, como diferencia de piedras.
+- [x] Usar inicialmente una evaluación sencilla, como diferencia de piedras.
 - [ ] Inicializar la elección con una jugada legal, incluso si todas pierden.
 - [ ] Establecer desempate determinista y convención de nodos.
-- [ ] Separar terminales y heurística: ninguna valoración no terminal supera una victoria.
+- [x] Separar terminales y heurística: ninguna valoración no terminal supera una victoria.
 - [ ] Conservar una forma de ejecutar la referencia a profundidad fija para las pruebas.
 
 **Validación:** victoria inmediata, defensa obligada, explosión decisiva,
 tablas, derrota inevitable y equivalencia para ambos colores. Comparar el
 valor obtenido con una enumeración manual en árboles pequeños.
+Los [casos de I02](casos-i02.md) fijan las jugadas, valores y nodos
+esperados. Queda conectar la búsqueda y contrastar sus resultados con el CSV.
 
 **Cierre:** decisiones y valores correctos. Esta variante sirve de referencia
 de corrección; no se considera todavía un jugador válido bajo tiempo.

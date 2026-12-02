@@ -156,6 +156,27 @@ El manifiesto del JAR conserva el punto de entrada del jugador.
 La publicación del commit y del tag queda pendiente del cambio de visibilidad
 del repositorio a privado. Siguiente etapa técnica: I02, minimax de referencia.
 
+## 2026-12-02 · Sesión 04 · Preparación de minimax de referencia
+
+Al comenzar I02, `origin/main` apuntaba al commit `1bd2e9c` de I01.
+La etiqueta `v0.1-casos` estaba en el repositorio local.
+
+Se preparó el fragmento de evaluación de hojas desde la perspectiva del
+jugador raíz. Usa diferencia de piedras en posiciones en curso y valores
+explícitos para victoria, derrota y tablas. El CSV conserva nueve árboles
+pequeños con las jugadas, valores y nodos esperados. Los casos de defensa
+permiten distinguir profundidad 1 de profundidad 2 con ambos colores.
+[Casos de referencia](casos-i02.md).
+
+La ejecución de `mvn -B -ntp verify` con Temurin 21, Maven 3.9.11 y
+compilación para Java 17 terminó correctamente. Pasaron 56 pruebas,
+incluidas 28 nuevas de evaluación y tamaño de árbol. Se declaró el apoyo
+de IA en la memoria. [Informe de las pruebas nuevas](evidencias/i02-pruebas-referencia.txt).
+
+**Estado:** I02 en curso. Queda implementar el recorrido de minimax
+a profundidad fija y comparar las jugadas, valores y nodos con el CSV.
+La etiqueta de cierre de I02 queda pendiente de esa verificación.
+
 ## Plantilla para una nueva sesión
 
 Copiar este apartado al añadir actividad real; no rellenar resultados por adelantado.

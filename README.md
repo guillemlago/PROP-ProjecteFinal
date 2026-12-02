@@ -15,15 +15,15 @@ presupuesto de 200 ms por movimiento. El trabajo combina búsqueda adversaria,
 una heurística específica del juego y experimentos reproducibles para medir
 el efecto de cada mejora.
 
-**Estado actual:** I01 verificada con casos de referencia del modelo y
-compilación independiente del módulo del jugador. `MyPlayer` todavía escoge
-una jugada aleatoria. La búsqueda y la heurística propia se desarrollarán
-en las siguientes iteraciones.
+**Estado actual:** I01 verificada e I02 en curso. Ya están preparados los
+casos de búsqueda a profundidad fija y la valoración de hojas.
+`MyPlayer` escoge una jugada aleatoria hasta que se conecte la búsqueda.
 
 ## Documentación
 
 - [Plan por iteraciones, sin fechas](bombardment-player/doc/iteraciones.md): tareas, dependencias y criterios de cierre.
 - [Casos de referencia de I01](bombardment-player/doc/casos-i01.md): posiciones FEN, resultados esperados y convenciones para la búsqueda.
+- [Casos de referencia de I02](bombardment-player/doc/casos-i02.md): valores de hoja y decisiones esperadas a profundidad fija.
 - [Diario de trabajo y experimentos](bombardment-player/doc/registre.md): actividad real y evidencias de cada etapa.
 - [Normativa y restricciones](bombardment-player/doc/normativa-y-restricciones.md): contrato técnico, evaluación y entrega.
 - [Guía técnica](bombardment-player/doc/guia-tecnica.md): API, ejecución y método de experimentación.

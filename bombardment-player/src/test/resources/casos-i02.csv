@@ -1,0 +1,10 @@
+id,fenInicial,profundidad,primeraJugadaOptima,valor,nodos
+meta-blancas, ..../W.../...B/.... w, 1, a3-a4, 1000, 4
+meta-negras, ..../...W/B.../.... b, 1, a2-a1, 1000, 4
+explosion-decisiva, ..../..../BB../WW.W w, 1, a1*, 1000, 7
+tablas-obligadas, ..../..../BB../W... w, 1, a1*, 0, 2
+defensa-blancas-horizonte-uno, ..../..../BW../.... w, 1, b2-a3, 0, 5
+defensa-blancas, ..../..../BW../.... w, 2, b2*, 0, 14
+defensa-negras-horizonte-uno, ..../WB../..../.... b, 1, b3-a2, 0, 5
+defensa-negras, ..../WB../..../.... b, 2, b3*, 0, 14
+derrota-inevitable, ..../..../...B/W... w, 2, a1-a2, -1000, 10
